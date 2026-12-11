@@ -1,11 +1,13 @@
 ﻿using SynchronizationDemo.Domain;
 
 SemaphoreExperiment semaphore = new();
-
+ProducerConsumer producerConsumer = new();
 while (true)
 {
     Console.WriteLine();
     Console.WriteLine("SYNCRONIZATON DEMO");
+    Console.WriteLine("1) semaphore");
+    Console.WriteLine("2) Producer/Consumer");
     Console.WriteLine("0. Esci");
     Console.Write("Scelta: ");
 
@@ -18,6 +20,7 @@ while (true)
             break;
 
         case "2":
+            producerConsumer.Run();
             break;
 
         case "3":
