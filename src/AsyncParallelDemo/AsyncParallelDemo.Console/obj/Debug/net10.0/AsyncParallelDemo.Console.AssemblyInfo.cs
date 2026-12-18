@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AsyncParallelDemo.Console")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63661d62c48930756eac8807cc474f27e3fe27b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e5a7db37f76a1cb260fab9a303002f080bb4e164")]
 [assembly: System.Reflection.AssemblyProductAttribute("AsyncParallelDemo.Console")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AsyncParallelDemo.Console")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
